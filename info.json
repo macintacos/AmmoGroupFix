@@ -1,0 +1,16 @@
+{
+  "name": "AmmoGroupFix",
+  "version": "1.0.0",
+  "title": "AmmoGroup Fix",
+  "author": "macintacos",
+  "homepage": "https://github.com/macintacos/AmmoGroupFix",
+  "factorio_version": "2.1",
+  "description": "Puts every ammo item and its recipes in AmmoGroup's Ammo tab, after other mods have re-sorted them into other tabs.",
+  "dependencies": [
+    "base >= 2.1",
+    "AmmoGroup",
+    "(?) factorio_qol_age_resorted_items",
+    "(?) RegularRecipeList-Compatible_with_AAI",
+    "(?) chemistry-tab"
+  ]
+}
